@@ -1,0 +1,1468 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>星曜南洋 · 新加坡+马来西亚 6天4晚完整旅游计划（12/14 出发）</title>
+  <style>
+    :root {
+      --bg-page: #F8FAFC;
+      --bg-card: #FFFFFF;
+      --bg-subtle: #F1F5F9;
+      --text-primary: #0F172A;
+      --text-secondary: #475569;
+      --text-muted: #64748B;
+      --border-light: #E2E8F0;
+      --border-strong: #CBD5E1;
+
+      --ocean-deep: #0B2545;
+      --ocean-mid: #134E6F;
+      --teal: #0F766E;
+      --teal-light: #F0FDFA;
+      --teal-border: #CCFBF1;
+
+      --gold: #B45309;
+      --gold-bg: #FFFBEB;
+      --gold-border: #FEF3C7;
+
+      --coral: #BE123C;
+      --coral-bg: #FFF1F2;
+      --coral-border: #FFE4E6;
+
+      --sky: #0369A1;
+      --sky-bg: #F0F9FF;
+      --sky-border: #E0F2FE;
+
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 8px 24px -4px rgba(15, 23, 42, 0.08), 0 2px 6px -2px rgba(15, 23, 42, 0.04);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 80px;
+    }
+
+    /* Sticky Top Nav */
+    .top-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .nav-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .nav-brand {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--ocean-deep);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+    }
+
+    .nav-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #0D9488, #0284C7);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .nav-links::-webkit-scrollbar { display: none; }
+
+    .nav-link {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      padding: 6px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .nav-link:hover {
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+    }
+
+    .nav-btn {
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--ocean-deep);
+      background: var(--ocean-deep);
+      color: #FFFFFF;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: opacity 0.15s ease;
+    }
+
+    .nav-btn:hover { opacity: 0.9; }
+
+    /* Container */
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 28px 20px 0;
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, #0B2545 0%, #134E6F 55%, #0F766E 100%);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 36px 40px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -80px;
+      top: -80px;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.22) 0%, rgba(56, 189, 248, 0) 70%);
+      pointer-events: none;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .hero-badge {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #F0FDFA;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-badge.gold {
+      background: rgba(245, 158, 11, 0.22);
+      border-color: rgba(251, 191, 36, 0.45);
+      color: #FEF3C7;
+    }
+
+    .hero h1 {
+      font-size: 30px;
+      font-weight: 750;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+
+    .hero-sub {
+      font-size: 15px;
+      color: rgba(241, 245, 249, 0.88);
+      max-width: 720px;
+      margin-bottom: 24px;
+    }
+
+    .hero-meta {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .hero-meta-item span {
+      display: block;
+      font-size: 11.5px;
+      color: rgba(226, 232, 240, 0.75);
+      margin-bottom: 2px;
+    }
+
+    .hero-meta-item strong {
+      font-size: 14.5px;
+      font-weight: 650;
+      color: #FFFFFF;
+    }
+
+    /* Flight Boarding Pass Cards */
+    .flight-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .flight-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 20px 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .flight-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      font-size: 12.5px;
+    }
+
+    .flight-dir {
+      font-weight: 700;
+      color: var(--teal);
+      background: var(--teal-light);
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+
+    .flight-no {
+      font-weight: 700;
+      color: var(--text-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .flight-route {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .airport {
+      flex: 1;
+    }
+
+    .airport.right {
+      text-align: right;
+    }
+
+    .airport-time {
+      font-size: 22px;
+      font-weight: 750;
+      color: var(--text-primary);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.2;
+    }
+
+    .airport-name {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .flight-line {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: var(--text-muted);
+      font-size: 11.5px;
+      min-width: 90px;
+    }
+
+    .flight-bar {
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--border-strong), var(--teal), var(--border-strong));
+      margin: 4px 0;
+      position: relative;
+    }
+
+    .flight-note {
+      font-size: 12px;
+      color: var(--text-muted);
+      padding-top: 10px;
+      border-top: 1px dashed var(--border-light);
+    }
+
+    /* Highlights Strip */
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .highlight-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hl-tag {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 5px;
+      display: inline-block;
+      margin-bottom: 8px;
+    }
+
+    .hl-teal { background: var(--teal-light); color: var(--teal); }
+    .hl-gold { background: var(--gold-bg); color: var(--gold); }
+    .hl-sky { background: var(--sky-bg); color: var(--sky); }
+    .hl-coral { background: var(--coral-bg); color: var(--coral); }
+
+    .highlight-card h3 {
+      font-size: 14.5px;
+      font-weight: 700;
+      margin-bottom: 4px;
+      color: var(--text-primary);
+    }
+
+    .highlight-card p {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* Section Container */
+    .section {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 28px 32px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 24px;
+      scroll-margin-top: 72px;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 22px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      font-size: 19px;
+      font-weight: 750;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--ocean-deep);
+      color: #FFFFFF;
+      font-size: 12.5px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Day Cards Timeline */
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .day-card {
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+
+    .day-header {
+      background: var(--bg-subtle);
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .day-title-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .day-pill {
+      background: var(--ocean-deep);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .day-date {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--teal);
+    }
+
+    .day-route {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .day-body {
+      padding: 18px 20px;
+    }
+
+    .spot-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .spot-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13.8px;
+      color: var(--text-secondary);
+    }
+
+    .spot-bullet {
+      width: 6px;
+      height: 6px;
+      min-width: 6px;
+      border-radius: 50%;
+      background: var(--teal);
+      margin-top: 9px;
+    }
+
+    .spot-item strong {
+      color: var(--text-primary);
+      font-weight: 650;
+    }
+
+    .inline-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 650;
+      padding: 1px 7px;
+      border-radius: 4px;
+      margin-left: 4px;
+      vertical-align: 1px;
+    }
+
+    .tag-gift { background: var(--coral-bg); color: var(--coral); border: 1px solid var(--coral-border); }
+    .tag-opt { background: var(--gold-bg); color: var(--gold); border: 1px solid var(--gold-border); }
+    .tag-tip { background: var(--sky-bg); color: var(--sky); border: 1px solid var(--sky-border); }
+
+    .day-footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border-light);
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .day-footer-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .day-footer-item b {
+      color: var(--text-primary);
+      font-weight: 650;
+    }
+
+    /* Hotel Grid */
+    .hotel-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .hotel-card {
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      background: #FFFFFF;
+    }
+
+    .hotel-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .hotel-city {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--teal);
+    }
+
+    .hotel-stars {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold);
+      background: var(--gold-bg);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .hotel-card h3 {
+      font-size: 15.5px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .hotel-desc {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-bottom: 10px;
+      line-height: 1.55;
+    }
+
+    .hotel-alt {
+      font-size: 12px;
+      color: var(--text-muted);
+      background: var(--bg-subtle);
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+    }
+
+    /* Cost & Optional Table */
+    .cost-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .cost-box {
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+    }
+
+    .cost-box.inc {
+      background: #F8FFFE;
+      border-color: var(--teal-border);
+    }
+
+    .cost-box.exc {
+      background: #FFFDF9;
+      border-color: var(--gold-border);
+    }
+
+    .cost-box h3 {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .cost-box.inc h3 { color: var(--teal); }
+    .cost-box.exc h3 { color: var(--gold); }
+
+    .cost-box ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .cost-box li {
+      padding-left: 14px;
+      position: relative;
+    }
+
+    .cost-box li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      font-weight: 700;
+    }
+
+    .cost-box.inc li::before { color: var(--teal); }
+    .cost-box.exc li::before { color: var(--gold); }
+
+    .opt-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+    }
+
+    .opt-table th, .opt-table td {
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .opt-table th {
+      background: var(--bg-subtle);
+      font-weight: 700;
+      color: var(--text-primary);
+      font-size: 13px;
+    }
+
+    .opt-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .price-cell {
+      font-weight: 750;
+      color: var(--coral);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Checklist */
+    .progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .progress-text {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--teal);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .progress-track {
+      width: 130px;
+      height: 8px;
+      background: var(--bg-subtle);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--teal);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    .reset-btn {
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border-light);
+      background: #FFFFFF;
+      color: var(--text-secondary);
+      cursor: pointer;
+    }
+
+    .reset-btn:hover { background: var(--bg-subtle); }
+
+    .checklist-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      padding: 13px 15px;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      background: #FFFFFF;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .check-item:hover {
+      border-color: var(--border-strong);
+      background: #FAFBFD;
+    }
+
+    .check-item.done {
+      background: #F8FAFC;
+    }
+
+    .check-item.done .check-title {
+      text-decoration: line-through;
+      color: var(--text-muted);
+    }
+
+    .check-item.done .check-desc {
+      color: #94A3B8;
+    }
+
+    .check-box {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 18px;
+      height: 18px;
+      min-width: 18px;
+      border: 1.8px solid #94A3B8;
+      border-radius: 5px;
+      margin-top: 2px;
+      cursor: pointer;
+      position: relative;
+      background: #FFFFFF;
+    }
+
+    .check-box:checked {
+      background: var(--teal);
+      border-color: var(--teal);
+    }
+
+    .check-box:checked::after {
+      content: "";
+      position: absolute;
+      left: 5px;
+      top: 2px;
+      width: 4.5px;
+      height: 8.5px;
+      border: solid #FFFFFF;
+      border-width: 0 2px 2px 0;
+      transform: rotate(45deg);
+    }
+
+    .check-title {
+      font-size: 14px;
+      font-weight: 650;
+      color: var(--text-primary);
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .check-desc {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .notice-banner {
+      margin-top: 18px;
+      background: var(--sky-bg);
+      border: 1px solid var(--sky-border);
+      border-radius: var(--radius-sm);
+      padding: 14px 18px;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .notice-banner strong {
+      color: var(--sky);
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-light);
+    }
+
+    /* Responsive */
+    @media (max-width: 820px) {
+      .hero { padding: 26px 22px; }
+      .hero h1 { font-size: 23px; }
+      .hero-meta, .highlights-grid { grid-template-columns: repeat(2, 1fr); }
+      .flight-grid, .hotel-grid, .cost-grid, .checklist-grid { grid-template-columns: 1fr; }
+      .section { padding: 22px 18px; }
+    }
+
+    @media (max-width: 520px) {
+      .nav-brand span.brand-sub { display: none; }
+      .hero-meta, .highlights-grid { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      .top-nav, .reset-btn { display: none; }
+      body { background: #FFFFFF; padding: 0; }
+      .container { padding: 0; }
+      .hero, .section, .day-card, .flight-card, .hotel-card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Navigation -->
+  <nav class="top-nav">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <span class="nav-dot"></span>
+        <span>星曜南洋 · 新马 6D4N</span>
+      </div>
+      <div class="nav-links">
+        <a href="#overview" class="nav-link">航班与亮点</a>
+        <a href="#itinerary" class="nav-link">每日行程</a>
+        <a href="#hotels" class="nav-link">精选酒店</a>
+        <a href="#cost" class="nav-link">费用与自选</a>
+        <a href="#checklist" class="nav-link">行前清单</a>
+      </div>
+      <button class="nav-btn" onclick="window.print()">导出 PDF</button>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- Hero -->
+    <header class="hero" id="overview">
+      <div class="hero-badges">
+        <span class="hero-badge">上海起止 · 马进马出</span>
+        <span class="hero-badge">新加坡 + 马来西亚双国免签</span>
+        <span class="hero-badge gold">真纯玩无套路 · 独家赠海洋生态馆门票</span>
+      </div>
+      <h1>星曜南洋 · 新加坡 + 马来西亚 6天4晚完整旅游计划</h1>
+      <p class="hero-sub">一次打卡狮城地标、圣淘沙海洋生态馆、马六甲世界文化遗产古城、波德申水屋海滨与吉隆坡双子塔商圈，全程 3 晚五钻 + 1 晚四钻高品质住宿。</p>
+
+      <div class="hero-meta">
+        <div class="hero-meta-item">
+          <span>计划出行日期</span>
+          <strong>2026年12月14日 – 12月19日</strong>
+        </div>
+        <div class="hero-meta-item">
+          <span>行程天数 / 城市</span>
+          <strong>6天4晚 · 新加坡/马六甲/波德申/吉隆坡</strong>
+        </div>
+        <div class="hero-meta-item">
+          <span>餐食标准</span>
+          <strong>含 4 早 4 正 + 赠南洋娘惹下午茶</strong>
+        </div>
+        <div class="hero-meta-item">
+          <span>签证政策</span>
+          <strong>新加坡 &amp; 马来西亚均已免签</strong>
+        </div>
+      </div>
+    </header>
+
+    <!-- Flights -->
+    <section class="flight-grid" aria-label="参考航班">
+      <div class="flight-card">
+        <div class="flight-header">
+          <span class="flight-dir">去程 · Day 1（12月14日 周一）</span>
+          <span class="flight-no">马来西亚航空 MH387</span>
+        </div>
+        <div class="flight-route">
+          <div class="airport">
+            <div class="airport-time">02:15</div>
+            <div class="airport-name">上海浦东国际机场 T2</div>
+          </div>
+          <div class="flight-line">
+            <span>直飞约 5h50m</span>
+            <div class="flight-bar"></div>
+            <span>红眼航班</span>
+          </div>
+          <div class="airport right">
+            <div class="airport-time">08:05</div>
+            <div class="airport-name">吉隆坡国际机场 T1</div>
+          </div>
+        </div>
+        <div class="flight-note">提示：建议 12月13日（周日）晚 23:00 左右抵达浦东 T2 集合值机；具体以《出团通知书》为准。</div>
+      </div>
+
+      <div class="flight-card">
+        <div class="flight-header">
+          <span class="flight-dir">回程 · Day 5–6（12月18日 周五）</span>
+          <span class="flight-no">马来西亚航空 MH386</span>
+        </div>
+        <div class="flight-route">
+          <div class="airport">
+            <div class="airport-time">19:45</div>
+            <div class="airport-name">吉隆坡国际机场 T1</div>
+          </div>
+          <div class="flight-line">
+            <span>直飞约 5h35m</span>
+            <div class="flight-bar"></div>
+            <span>次日凌晨抵达</span>
+          </div>
+          <div class="airport right">
+            <div class="airport-time">01:20<sup style="font-size:12px;color:#0F766E;">+1</sup></div>
+            <div class="airport-name">上海浦东国际机场 T2</div>
+          </div>
+        </div>
+        <div class="flight-note">提示：12月19日（周六）凌晨 01:20 抵达浦东 T2，请提前预约接机或规划返程交通。</div>
+      </div>
+    </section>
+
+    <!-- Core Highlights -->
+    <section class="highlights-grid" aria-label="行程核心亮点">
+      <div class="highlight-card">
+        <span class="hl-tag hl-coral">独家赠送 · 价值260元</span>
+        <h3>新加坡海洋生态馆</h3>
+        <p>原 S.E.A. 海洋馆 2025 全新升级，22 个主题展区、4500 万公升水量、10 万+海洋生灵。</p>
+      </div>
+      <div class="highlight-card">
+        <span class="hl-tag hl-gold">尊享住宿 · 3晚五钻</span>
+        <h3>双子塔套房 + 水屋</h3>
+        <p>吉隆坡锁定市中心五钻（温德姆套房/宾乐雅）、波德申特色水屋、马六甲五钻惠胜/希尔顿。</p>
+      </div>
+      <div class="highlight-card">
+        <span class="hl-tag hl-teal">地道美食 · 4早4正</span>
+        <h3>南洋风味 + 娘惹下午茶</h3>
+        <p>含南洋风味餐、马来奶油虾、娘惹风味餐、肉骨茶/养生锅，特别加赠南洋特色下午茶。</p>
+      </div>
+      <div class="highlight-card">
+        <span class="hl-tag hl-sky">丝滑出行 · 两国免签</span>
+        <h3>说走就走纯玩团</h3>
+        <p>大陆因私护照享新马双国免签，全程中文领队陪同，无强制购物套路。</p>
+      </div>
+    </section>
+
+    <!-- Section 1: Day-by-Day Itinerary -->
+    <section class="section" id="itinerary">
+      <div class="section-header">
+        <h2 class="section-title">
+          <span class="section-num">01</span>
+          每日详细行程安排（12月14日 – 12月19日）
+        </h2>
+      </div>
+
+      <div class="timeline">
+        <!-- Day 1 -->
+        <article class="day-card">
+          <div class="day-header">
+            <div class="day-title-group">
+              <span class="day-pill">DAY 01</span>
+              <span class="day-date">12月14日（周一）</span>
+              <span class="day-route">上海浦东 T2 ✈ 吉隆坡 T1 → 驱车前往新加坡</span>
+            </div>
+          </div>
+          <div class="day-body">
+            <ul class="spot-list">
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>凌晨直飞吉隆坡</strong>：搭乘参考航班 <strong>MH387 (02:15–08:05)</strong> 飞抵吉隆坡国际机场 T1。</div>
+              </li>
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>驱车送往新加坡并入住休整</strong>：落地接机后乘车前往新加坡（车程较长，每 3 小时安排停车休息一次），抵达酒店办理入住，养精蓄锐迎接次日精彩行程。</div>
+              </li>
+            </ul>
+            <div class="day-footer">
+              <div class="day-footer-item">🍽️ 餐食：<b>早/午/晚自理</b></div>
+              <div class="day-footer-item">🏨 住宿：<b>新加坡城东乐怡度假村或同级 4 钻酒店</b>（面积约 15–20㎡）</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Day 2 -->
+        <article class="day-card">
+          <div class="day-header">
+            <div class="day-title-group">
+              <span class="day-pill">DAY 02</span>
+              <span class="day-date">12月15日（周二）</span>
+              <span class="day-route">新加坡网红地标打卡 → 新山过关 → 马六甲</span>
+            </div>
+          </div>
+          <div class="day-body">
+            <ul class="spot-list">
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>鱼尾狮公园</strong>：打卡新加坡河河口的标志性狮头鱼身像，眺望滨海湾金沙全景。</div>
+              </li>
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>车游英殖民地风景区</strong>：沿途欣赏国会大厦、市政厅、高等法院、滨海艺术中心、莱佛士登岸遗址、维多利亚剧院、国家美术馆、莱佛士酒店、赞美广场及旧禧街警察局。</div>
+              </li>
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>滨海湾花园 · 擎天大树</strong>（约 30 分钟，不含室内冷室花园门票）：打卡垂直热带花园地标。</div>
+              </li>
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>甘榜格南 或 哈芝巷</strong><span class="inline-tag tag-tip">当天2选1</span>：漫步新加坡最古老的马来穆斯林文化区，欣赏苏丹清真寺与彩色涂鸦街巷。</div>
+              </li>
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>圣淘沙岛 · 新加坡海洋生态馆</strong><span class="inline-tag tag-gift">独家赠送首道门票</span>：沉浸式探索 22 个主题展区与数千只海月水母（注：若当天无法安排则替换为新加坡飞禽公园）。</div>
+              </li>
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>新山过关前往马六甲</strong>：指定时间集合经新山关口入境马来西亚，马来导游接团乘车前往马六甲入住。</div>
+              </li>
+            </ul>
+            <div class="day-footer">
+              <div class="day-footer-item">🍽️ 餐食：<b>早（酒店）｜午（南洋风味餐）｜晚（马来奶油虾）</b></div>
+              <div class="day-footer-item">🏨 住宿：<b>马六甲惠胜 / 希尔顿逸林 / 宾乐雅或同级 5 钻酒店</b></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Day 3 -->
+        <article class="day-card">
+          <div class="day-header">
+            <div class="day-title-group">
+              <span class="day-pill">DAY 03</span>
+              <span class="day-date">12月16日（周三）</span>
+              <span class="day-route">马六甲世遗古城巡礼 → 波德申海滨度假</span>
+            </div>
+          </div>
+          <div class="day-body">
+            <ul class="spot-list">
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>圣地亚哥城堡 &amp; 圣保罗教堂</strong>：探访 1511 年葡萄牙要塞遗迹与 1521 年圣保罗教堂山顶风光。</div>
+              </li>
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>马六甲海峡清真寺（外观）</strong>：建于人工岛上的海上清真寺，涨潮时宛如浮于海峡之上。</div>
+              </li>
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>荷兰红屋 + 荷兰广场</strong>（红屋不入内）：东方现存最古老的荷兰殖民建筑群，经典拍照地标。</div>
+              </li>
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>三宝井 &amp; 宝山亭</strong>：纪念明朝郑和七下西洋的 1646 年古老华人庙宇与“圣水”古井。</div>
+              </li>
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>南洋特色娘惹下午茶</strong><span class="inline-tag tag-gift">特别赠送</span>：品尝地道南洋糕点与饮品，随后驱车前往海滨胜地波德申。</div>
+              </li>
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>波德申出海半日 + 海鲜 BBQ 大餐</strong><span class="inline-tag tag-opt">可选自费 650元/人</span>：快艇畅游绿湖湾、红树林保护区、石头岛、海盗岛（不上岛）、巫师山与钻石岛，体验浮潜、摩托艇、香蕉船各一次并享用海鲜烧烤。</div>
+              </li>
+            </ul>
+            <div class="day-footer">
+              <div class="day-footer-item">🍽️ 餐食：<b>早（酒店）｜午（马来娘惹风味餐）｜晚（自理，选出海含海鲜BBQ）</b></div>
+              <div class="day-footer-item">🏨 住宿：<b>波德申塔斯克特色水屋（满房安排塔楼）或同级 5 钻酒店</b></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Day 4 -->
+        <article class="day-card">
+          <div class="day-header">
+            <div class="day-title-group">
+              <span class="day-pill">DAY 04</span>
+              <span class="day-date">12月17日（周四）</span>
+              <span class="day-route">波德申 → 太子城 → 吉隆坡市区精华游</span>
+            </div>
+          </div>
+          <div class="day-body">
+            <ul class="spot-list">
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>粉红清真寺 + 首相署 + 太子城广场</strong><span class="inline-tag tag-tip">女性需借罩袍</span>：东南亚最大水上清真寺（入口右侧可借罩袍，开放至 16:00）。</div>
+              </li>
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>巧克力手工 DIY</strong>（约 60 分钟）：了解热带可可工艺，亲手制作专属手工巧克力。</div>
+              </li>
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>黑风洞 + MURUGAN 镀金战神塑像</strong>：打卡网红 272 级七彩阶梯与印度教朝拜溶洞圣地。</div>
+              </li>
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>新国家皇宫（外观 10 分钟）&amp; 独立广场</strong>：打卡马来西亚历史独立地标与多元建筑群。</div>
+              </li>
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>国家石油公司双子塔 KLCC（外观拍照）&amp; 莎罗马玻璃桥</strong>：打卡 452 米世界最高双峰塔与槟榔叶灵感网红桥 Saloma Link。</div>
+              </li>
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>亚罗街美食夜市</strong>：200+ 摊位汇集南洋大排档与热带水果，推荐打卡周杰伦同款<strong>「黄亚华小食店」</strong>（福建炒面、鸡肉沙嗲）。</div>
+              </li>
+            </ul>
+            <div class="day-footer">
+              <div class="day-footer-item">🍽️ 餐食：<b>早（酒店）｜午（南洋养生锅或肉骨茶）｜晚（自理·推荐亚罗街）</b></div>
+              <div class="day-footer-item">🏨 住宿：<b>吉隆坡双子塔温德姆套房 / 宾乐雅臻选或同级 5 钻酒店</b></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Day 5 -->
+        <article class="day-card">
+          <div class="day-header">
+            <div class="day-title-group">
+              <span class="day-pill">DAY 05</span>
+              <span class="day-date">12月18日（周五）</span>
+              <span class="day-route">吉隆坡自由休整 → 机场送机 ✈ 飞返上海</span>
+            </div>
+          </div>
+          <div class="day-body">
+            <ul class="spot-list">
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>悠闲早餐与市区自由时光</strong>：酒店享用早餐后可于武吉免登 / 柏威年 / 双子塔商圈采购伴手礼、体验空中泳池或自由用餐。</div>
+              </li>
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>指定时间集合送机</strong>：前往吉隆坡国际机场 T1，搭乘参考航班 <strong>MH386 (19:45–01:20+1)</strong> 直飞上海。</div>
+              </li>
+            </ul>
+            <div class="day-footer">
+              <div class="day-footer-item">🍽️ 餐食：<b>早（酒店）｜午/晚自理</b></div>
+              <div class="day-footer-item">🏨 住宿：<b>夜宿飞机</b></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Day 6 -->
+        <article class="day-card">
+          <div class="day-header">
+            <div class="day-title-group">
+              <span class="day-pill">DAY 06</span>
+              <span class="day-date">12月19日（周六）</span>
+              <span class="day-route">凌晨抵达上海浦东国际机场 T2</span>
+            </div>
+          </div>
+          <div class="day-body">
+            <ul class="spot-list">
+              <li class="spot-item">
+                <span class="spot-bullet"></span>
+                <div><strong>平安返抵上海</strong>：约凌晨 <strong>01:20</strong> 降落上海浦东 T2，提取行李返回温馨的家，圆满结束新马南洋之旅！</div>
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 2: Hotels -->
+    <section class="section" id="hotels">
+      <div class="section-header">
+        <h2 class="section-title">
+          <span class="section-num">02</span>
+          全程精选参考酒店（3晚五钻 + 1晚四钻）
+        </h2>
+      </div>
+
+      <div class="hotel-grid">
+        <div class="hotel-card">
+          <div class="hotel-top">
+            <span class="hotel-city">D1 · 新加坡</span>
+            <span class="hotel-stars">携程四钻</span>
+          </div>
+          <h3>城东乐怡度假村 D'Resort@Downtown East</h3>
+          <p class="hotel-desc">靠近东海岸休闲区；注：新加坡酒店面积普遍偏紧凑（四钻约 15–20㎡），如携带 1.3m+ 或 8 岁以上不占床儿童建议前台加床。</p>
+          <div class="hotel-alt">同级备选：德威美居 / 珍珠山瑞丽 / 悦乐樟宜 / 柏薇樟宜 / RELC 国际 / 福康宁 YWCA / 庄家大酒店</div>
+        </div>
+
+        <div class="hotel-card">
+          <div class="hotel-top">
+            <span class="hotel-city">D2 · 马六甲</span>
+            <span class="hotel-stars">携程五钻</span>
+          </div>
+          <h3>马六甲惠胜酒店 Hatten Hotel Melaka</h3>
+          <p class="hotel-desc">市中心五星全套房酒店，天桥直达英雄广场，步行可达鸡场街与荷兰红屋；配备顶层 ALTO 高空酒廊与景观泳池，可赏海峡日落。</p>
+          <div class="hotel-alt">同级备选：马六甲希尔顿逸林 / 爱化摩沙宾乐雅度假村 / 马六甲假日酒店</div>
+        </div>
+
+        <div class="hotel-card">
+          <div class="hotel-top">
+            <span class="hotel-city">D3 · 波德申</span>
+            <span class="hotel-stars">携程五钻</span>
+          </div>
+          <h3>波德申塔斯克特色水屋 Tasik Villa</h3>
+          <p class="hotel-desc">海滨湖景特色度假村，体验南洋水屋风情（如遇满房则安排塔楼房型），适合亲子与放松休整。</p>
+          <div class="hotel-alt">同级备选：雅维林海中天酒店 Avillion / 丽昇海上泳池别墅 Grand Lexis</div>
+        </div>
+
+        <div class="hotel-card">
+          <div class="hotel-top">
+            <span class="hotel-city">D4 · 吉隆坡市中心</span>
+            <span class="hotel-stars">国五 · 携程五钻</span>
+          </div>
+          <h3>双子塔温德姆套房 / 宾乐雅臻选酒店</h3>
+          <p class="hotel-desc">黄金三角核心地段，步行直达双子塔与柏威年商圈！温德姆提供 68㎡ 起公寓套房（带厨房洗烘机 + 46层无边泳池）；宾乐雅直面吉隆坡塔与默迪卡 118。</p>
+          <div class="hotel-alt">同级备选：吉隆坡喜来登帝国酒店 Sheraton Imperial Kuala Lumpur</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Cost & Optional -->
+    <section class="section" id="cost">
+      <div class="section-header">
+        <h2 class="section-title">
+          <span class="section-num">03</span>
+          费用说明与可选自费项目
+        </h2>
+      </div>
+
+      <div class="cost-grid">
+        <div class="cost-box inc">
+          <h3>✓ 费用包含</h3>
+          <ul>
+            <li><strong>机票</strong>：行程所列往返经济舱团体机票（100%切位，一经开票不可退、改、签；取消将收取 2000 元/人机票损失及其他损失）。</li>
+            <li><strong>住宿</strong>：4 晚行程所列等级酒店（2 人 1 房，无自然单间）。</li>
+            <li><strong>门票</strong>：行程表所列景点首道门票 + 独家赠送新加坡海洋生态馆门票。</li>
+            <li><strong>餐食与服务</strong>：4 早 4 正餐食 + 赠娘惹下午茶；全程中文领队服务。</li>
+          </ul>
+        </div>
+
+        <div class="cost-box exc">
+          <h3>! 费用不含与现场必缴</h3>
+          <ul>
+            <li><strong>马段导游小费</strong>：<strong>100 元/人</strong>（不含在团费内）。</li>
+            <li><strong>马来西亚酒店消费税</strong>：<strong>10–17 马币/间/晚</strong>（境外酒店前台现付）。</li>
+            <li><strong>单房差 / 脱团费</strong>：全程单房差 1350 元/人；脱团费 600 元/人/天。</li>
+            <li><strong>儿童政策</strong>：2–12 岁不占床减 500 元（含早）；12–18 岁必须占床同成人价。</li>
+            <li><strong>保险与个人消费</strong>：不含税金、行李超重费、个人消费；<strong>强烈建议自购个人旅游意外险 + 航班延误险</strong>。</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 style="font-size:14.5px;font-weight:700;margin-bottom:10px;color:var(--text-primary);">可选购推荐项目（自愿参加，境外签字确认为准）</h3>
+      <table class="opt-table">
+        <thead>
+          <tr>
+            <th>推荐项目名称</th>
+            <th>包含内容</th>
+            <th>参考价格</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>波德申出海半日 + 海鲜 BBQ</strong></td>
+            <td>快艇游绿湖湾/红树林/石头岛/钻石岛 + 浮潜、摩托艇、香蕉船每人各一次 + 海鲜 BBQ 大餐</td>
+            <td class="price-cell">650 元 / 人</td>
+          </tr>
+          <tr>
+            <td><strong>马六甲深度文化 + 海鲜套餐</strong></td>
+            <td>马来民居 + 龙船游马六甲海峡 + 文化街彩虹墙 + 三轮车 + 知名甜品煎蕊 (Chendol) + 波德申海鲜龙虎烩</td>
+            <td class="price-cell">700 元 / 人</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Section 4: Interactive Pre-trip Checklist -->
+    <section class="section" id="checklist">
+      <div class="section-header">
+        <h2 class="section-title">
+          <span class="section-num">04</span>
+          行前准备与必带清单（支持点击勾选）
+        </h2>
+        <div class="progress-wrap">
+          <span class="progress-text" id="progressText">已完成 0 / 10</span>
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <button class="reset-btn" id="resetBtn">重置</button>
+        </div>
+      </div>
+
+      <div class="checklist-grid">
+        <div class="check-item">
+          <input type="checkbox" class="check-box" data-id="c1" />
+          <div>
+            <span class="check-title">核查护照有效期与空白页</span>
+            <p class="check-desc">行程结束后至少 <strong>6 个月以上有效期</strong>，且至少有<strong>连续 4 页空白签证页</strong>（不含备注页）；出发当天带好原件。</p>
+          </div>
+        </div>
+
+        <div class="check-item">
+          <input type="checkbox" class="check-box" data-id="c2" />
+          <div>
+            <span class="check-title">提前提交材料 &amp; 查收《出团通知书》</span>
+            <p class="check-desc">所有参团材料至少提前 <strong>10 个工作日</strong>提交旅行社；出发前 2–3 天确认最终航班、酒店与领队联系方式。</p>
+          </div>
+        </div>
+
+        <div class="check-item">
+          <input type="checkbox" class="check-box" data-id="c3" />
+          <div>
+            <span class="check-title">填写新马电子入境卡（SGAC / MDAC）</span>
+            <p class="check-desc">新马双国免签但均需在入境前 3 天内在线申报电子入境卡，建议提前在手机保存好回执截图。</p>
+          </div>
+        </div>
+
+        <div class="check-item">
+          <input type="checkbox" class="check-box" data-id="c4" />
+          <div>
+            <span class="check-title">购买旅游意外险 + 航班延误险</span>
+            <p class="check-desc">航司延误或不可抗力不在团费赔付范围，出行前务必为全员投保境外医疗意外与延误险。</p>
+          </div>
+        </div>
+
+        <div class="check-item">
+          <input type="checkbox" class="check-box" data-id="c5" />
+          <div>
+            <span class="check-title">兑换少量新币 (SGD) 与马币 (MYR) 现金</span>
+            <p class="check-desc">备好现金用于支付马来西亚酒店税（10–17 马币/间/晚）及夜市小吃；另备银联/VISA/Master 信用卡及支付宝/微信。</p>
+          </div>
+        </div>
+
+        <div class="check-item">
+          <input type="checkbox" class="check-box" data-id="c6" />
+          <div>
+            <span class="check-title">英标三角方插转换头 + 充电宝</span>
+            <p class="check-desc">新马电压均为 220V，插座为<strong>英标三角方插</strong>，请自备转换插头及符合登机标准的充电宝。</p>
+          </div>
+        </div>
+
+        <div class="check-item">
+          <input type="checkbox" class="check-box" data-id="c7" />
+          <div>
+            <span class="check-title">开通国际漫游 / 备好新马流量卡</span>
+            <p class="check-desc">确保出境后手机保持网络畅通，方便与领队联系、查地图及手机支付。</p>
+          </div>
+        </div>
+
+        <div class="check-item">
+          <input type="checkbox" class="check-box" data-id="c8" />
+          <div>
+            <span class="check-title">夏季服饰、防晒雨具与舒适步行鞋</span>
+            <p class="check-desc">新马常年热带气候且午后多阵雨；黑风洞需爬 272 级台阶，务必穿轻便防滑运动鞋并带晴雨伞、高倍防晒。</p>
+          </div>
+        </div>
+
+        <div class="check-item">
+          <input type="checkbox" class="check-box" data-id="c9" />
+          <div>
+            <span class="check-title">红眼航班护航包 + 海边泳装</span>
+            <p class="check-desc">去回均为夜航，备好 U 型枕、眼罩、薄外套（机舱及冷气较足）；如计划波德申出海，另备泳衣与手机防水袋。</p>
+          </div>
+        </div>
+
+        <div class="check-item">
+          <input type="checkbox" class="check-box" data-id="c10" />
+          <div>
+            <span class="check-title">特殊人群材料（儿童 / 老人 / 港澳台外籍）</span>
+            <p class="check-desc">儿童备出生证复印件；65–70 岁老人签免责书并备健康证明；港澳台备回乡证/台胞证，外籍核对多次回中国签证。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="notice-banner">
+        <strong>温馨提示：</strong>新马免签后新山陆路关口高峰期人流量较大，可能出现排队或拼车接送过关情况，请配合领队节奏；旅游结束前请务必如实填写并签字确认《意见反馈表》；自由活动期间结伴出行，注意人身与财物安全。
+      </div>
+    </section>
+
+    <footer class="footer">
+      本页面依据《星曜南洋 · 马来西亚+新加坡 6天4晚跟团游》行程单整理制作 · 实际航班时间、酒店与游览顺序请以最终《出团通知书》为准。
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const KEY = 'sg_my_6d4n_checklist_v1';
+      const boxes = Array.from(document.querySelectorAll('.check-box'));
+      const progressText = document.getElementById('progressText');
+      const progressFill = document.getElementById('progressFill');
+      const resetBtn = document.getElementById('resetBtn');
+
+      function load() {
+        try { return JSON.parse(localStorage.getItem(KEY) || '{}'); }
+        catch { return {}; }
+      }
+
+      function save(data) {
+        try { localStorage.setItem(KEY, JSON.stringify(data)); }
+        catch {}
+      }
+
+      function render() {
+        let done = 0;
+        boxes.forEach((b) => {
+          const card = b.closest('.check-item');
+          if (b.checked) {
+            done++;
+            card.classList.add('done');
+          } else {
+            card.classList.remove('done');
+          }
+        });
+        const pct = Math.round((done / boxes.length) * 100);
+        progressText.textContent = `已完成 ${done} / ${boxes.length}`;
+        progressFill.style.width = `${pct}%`;
+      }
+
+      const state = load();
+      boxes.forEach((b) => {
+        if (state[b.dataset.id]) b.checked = true;
+        b.addEventListener('change', () => {
+          const cur = load();
+          cur[b.dataset.id] = b.checked;
+          save(cur);
+          render();
+        });
+        const card = b.closest('.check-item');
+        card.addEventListener('click', (e) => {
+          if (e.target !== b) {
+            b.checked = !b.checked;
+            b.dispatchEvent(new Event('change'));
+          }
+        });
+      });
+
+      resetBtn.addEventListener('click', () => {
+        boxes.forEach((b) => (b.checked = false));
+        save({});
+        render();
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
